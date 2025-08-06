@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MethodOverloadingDemoCSharp-63", "MethodOverloadingDemoCSharp-63\MethodOverloadingDemoCSharp-63.csproj", "{FDA841CC-0CA8-4B49-B5F7-1BA04AA472FA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDA841CC-0CA8-4B49-B5F7-1BA04AA472FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDA841CC-0CA8-4B49-B5F7-1BA04AA472FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDA841CC-0CA8-4B49-B5F7-1BA04AA472FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDA841CC-0CA8-4B49-B5F7-1BA04AA472FA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
